@@ -1,0 +1,25 @@
+body{
+    font-family: arial;
+    color: red;
+    font-weight: bold;    
+}
+h2{
+    font-family: algerian;
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+p.dois{
+    text-align: left;
+}
+p.tres{
+    text-align: left;
+}
+p.quatro{
+    text-align: center;
+    font-style: italic;
+}
+p.cinco{
+    text-align: right;
+}

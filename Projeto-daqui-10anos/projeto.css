@@ -1,0 +1,66 @@
+body{
+    font-family: Arial;
+    color: black;
+}
+#geral {
+    width: 700px;
+    margin: auto;
+    background-color: #ffffff;
+    color: #333333;
+    border: 1px solid gray;
+}
+
+#cabecalho, #esquerda, #conteudo, #rodape {
+    padding: 10px;
+}
+
+#cabecalho {
+    background-color: yellow;
+    border-bottom: 1px solid gray;
+}
+
+#esquerda {
+    float: left;
+    width: 150px;
+    background-color: white;
+}
+
+#conteudo {
+    float: left;
+    width: 500px;
+    border-left: 1px solid gray;
+    text-align: justify;
+}
+
+#rodape {
+    clear: both;
+    color: #333333;
+    background-color: yellow;
+    border-top: 1px solid gray;
+}
+span{
+    font-style: italic;
+    font-weight: bold;
+}
+
+h1{
+    font-size: 45px;
+}
+a{
+    a {
+        color: blue;
+        text-decoration: none; /* remove o sublinhado */
+      }
+      
+      a:hover {
+        color: red; /* muda a cor quando passa o mouse */
+      }
+      
+      a:visited {
+        color: purple; /* cor de link já visitado */
+      }
+      
+      a:active {
+        color: orange; /* quando o link é clicado */
+      }
+}

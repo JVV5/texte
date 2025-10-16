@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro com Tabela</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      color: #cc0000;
+    }
+
+    .container {
+      width: 600px;
+      margin: 20px auto;
+      border: 1px solid #000;
+    }
+
+    .top-bar, .bottom-bar {
+      background-color: #cc0000;
+      height: 30px;
+    }
+
+    .titulo {
+      color: brown;
+      font-weight: bold;
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px auto;
+    }
+
+    td {
+      border: 1px solid black;
+      padding: 8px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 95%;
+    }
+
+    .checkbox,
+    .buttons {
+      text-align: center;
+      padding: 10px;
+    }
+
+    .rodape {
+      text-align: center;
+      font-size: 12px;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body text="red">
+  <div class="top-bar"></div>
+  <div class="titulo">🍕 Cadastre-se e receba nossas atualizações</div>
+
+  <form>
+    <table>
+      <tr>
+        <td align="right">Nome:</td>
+        <td><input type="text" name="nome"></td>
+      </tr>
+      <tr>
+        <td align="right">Senha:</td>
+        <td><input type="password" name="senha"></td>
+      </tr>
+      <tr>
+        <td align="right">Confirmação de senha:</td>
+        <td><input type="password" name="confirmar"></td>
+      </tr>
+      <tr>
+        <td align="right">Seu tipo de Pizza preferido:</td>
+        <td>
+          <select name="pizza">
+            <option>Margherita</option>
+            <option>Calabresa</option>
+            <option>Portuguesa</option>
+            <option>Frango com Catupiry</option>
+            <option>siciliana</option>
+            <option>Especial do chefe</option>
+            <option>Bacon</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td align="right">Quantas vezes come Pizza por mes?</td>
+        <td>
+          <input type="radio" name="frequencia" value="1-5"> Entre 1 a 5<br>
+          <input type="radio" name="frequencia" value="5-10"> 5 a 10<br>
+          <input type="radio" name="frequencia" value="10+"> Mais de 10
+        </td>
+      </tr>
+      <tr>
+        <td align="right">Comentário:</td>
+        <td><textarea name="comentario" rows="3"></textarea></td>
+      </tr>
+      <tr>
+        <td align="center" colspan="2">
+          <input type="checkbox" name="emails" checked>
+         <move right>   </move>Deseja receber e-mails dos nossos parceiros
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" class="buttons">
+          <input type="submit" value="Enviar">
+          <input type="reset" value="Limpar">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+  <div class="rodape">
+    www.pizzaonline.com.br
+  </div>
+  <div class="bottom-bar"></div>
+</div>
+<a href="trabalho-10anos.html">Home</a>
+
+</body>
+</html>

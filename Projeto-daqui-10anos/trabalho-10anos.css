@@ -1,0 +1,80 @@
+
+body{
+    font-family: arial;
+}
+
+    
+    #geral{
+        width: 800px;
+        margin: auto;
+        border: 1px solid gray;
+        
+    }
+
+    #cabecalho, #esquerda, #conteudo, #rodape, #direita{
+        padding: 10px;
+        
+    }
+
+    #cabecalho{
+        background-color: #ffff;
+        border-bottom: 1px solid gray;
+        background-image: url(banner-jvv2.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 150px;
+    }
+
+    #esquerda{
+        float: left;
+        width: 130px;
+        background-color: aliceblue;
+        border-right: 1px solid gray;
+    }
+
+    #conteudo{
+        float: left;
+        width: 470px;
+        background-color: white;
+        border-bottom: 1px solid gray;
+        border-right: 1px solid gray;
+       
+    }
+
+    #direita{
+        float: right;
+        width: 195px;
+        border-left: 1px solid gray;
+        background-color: aliceblue;
+
+        background-image: url(joao-10anos.jpeg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 158px;
+        
+    }
+    #rodape{
+        clear: both; 
+        background-color: #38d6d1;
+        border-top: 1px solid gray;
+        bottom: 0px;
+    }
+
+    span{
+        font-style: italic;
+        font-weight: bold;
+    }
+    
+   #corpo{
+    display: flex;
+}
+
+    *{
+    box-sizing: border-box;
+}
+.sub{
+    font-weight: bold;
+}
+    

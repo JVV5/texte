@@ -1,0 +1,37 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(fundo-final.jpg);
+}
+
+h1{
+    text-align: right;
+    background-color: burlywood;
+    width: 100%;
+}
+hr{
+    color: burlywood;
+}
+
+p{
+    color: burlywood;
+    padding-left: 15px;
+    padding-right: 15px;
+    text-align: justify;
+}
+
+h4{
+    text-align: left;
+    background-color: burlywood;
+    width: 100%;
+}
+div{
+    border-style: dotted;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-color: #ccbb99;
+    border-width: 1px;
+
+}
+span{
+    font-style: italic;
+}
